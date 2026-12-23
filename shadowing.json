@@ -1,50 +1,50 @@
-{
-  "languages": [
-    {
-      "id": "en",
-      "name": "English"
-    },
-    {
-      "id": "de",
-      "name": "German"
-    },
-    {
-      "id": "ar",
-      "name": "Arabic"
+                  {
+                    "startSec": 1018.0,
+                    "endSec": 1027.0,
+                    "text": "Das ist eine ganze Höhlenfamilie. Sie suchen bestimmt nach Essen. Schau, George. Der dort sieht genauso aus wie du."
+                  },
+                  {
+                    "startSec": 1027.0,
+                    "endSec": 1031.0,
+                    "text": "Ist das nicht erstaunlich, Papa Wutz? So toll."
+                  },
+                  {
+                    "startSec": 1031.0,
+                    "endSec": 1040.0,
+                    "text": "Papa Wutz muss wirklich, wirklich dringend auf die Toilette. Versuchen wir das nächste Stockwerk."
+                  },
+                  {
+                    "startSec": 1040.0,
+                    "endSec": 1047.0,
+                    "text": "Ich musste nur die Glühbirne wechseln. Hurra! Oh, hast du es eilig, Papa Wutz?"
+                  },
+                  {
+                    "startSec": 1047.0,
+                    "endSec": 1051.0,
+                    "text": "Er muss schon seit fünfundsechzig Millionen Jahren dringend zur Toilette."
+                  },
+                  {
+                    "startSec": 1051.0,
+                    "endSec": 1061.0,
+                    "text": "Ah, viel besser. Jetzt geht die Zeitreise weiter. Als Nächstes die ganze Geschichte von allem. Dinosaurier!"
+                  },
+                  {
+                    "startSec": 1061.0,
+                    "endSec": 1065.0,
+                    "text": "Alle lieben Zeitreisen, aber George wird Dinosaurier immer am allermeisten lieben."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
     }
   ],
-  "series": [
-    {
-      "id": "cocomelon_english",
-      "seriesTitle": "CoComelon - Nursery Rhymes",
-      "learningLanguage": "en",
-      "accent": "American",
-      "coverImageUrl": "https://i.ytimg.com/vi/TJmTHuuYx3k/hqdefault.jpg",
-      "episodes": [
-        {
-          "id": "en_wheels_on_the_bus",
-          "episodeTitle": "Wheels on the Bus (Play Version)",
-          "youtubeUrl": "https://www.youtube.com/watch?v=TJmTHuuYx3k",
-          "level": "A1",
-          "subtitleTimingStatus": "estimated_for_initial_ui_testing",
-          "subtitles": {
-            "original": {
-              "language": "en",
-              "cues": [
-                {
-                  "startSec": 5,
-                  "endSec": 10,
-                  "text": "The wheels on the bus go round and round."
-                },
-                {
-                  "startSec": 10,
-                  "endSec": 14,
-                  "text": "Round and round."
-                },
-                {
-                  "startSec": 14,
-                  "endSec": 18,
-                  "text": "Round and round."
-                },
-                {
-                  "startSec": 18,
+  "metadata": {
+    "subtitleTimeBasis": "absolute_video_time",
+    "sourceTranscript": "Transcript and timestamps supplied by the user in chat.",
+    "timingWarning": "startSec values follow the supplied timestamps. endSec is inferred from the next cue start (or a short final hold), so verify end boundaries against the video before using for precise word-level synchronization.",
+    "translationWarning": "Arabic and German translations are newly written translations for learning use, not official subtitle files."
+  }
+}
