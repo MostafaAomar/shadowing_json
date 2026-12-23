@@ -1,89 +1,50 @@
-
-
 {
+  "languages": [
+    {
+      "id": "en",
+      "name": "English"
+    },
+    {
+      "id": "de",
+      "name": "German"
+    },
+    {
+      "id": "ar",
+      "name": "Arabic"
+    }
+  ],
   "series": [
     {
-      "id": "peppa_pig",
-      "seriesTitle": "Peppa Pig",
-      "coverImageUrl": "",
-      "cefrLevel": "A1",
-      "englishAccent": "British",
-      "playlistUrl": "",
-      "officialChannelUrl": "https://www.youtube.com/@PeppaPigOfficial",
+      "id": "cocomelon_english",
+      "seriesTitle": "CoComelon - Nursery Rhymes",
+      "learningLanguage": "en",
+      "accent": "American",
+      "coverImageUrl": "https://i.ytimg.com/vi/TJmTHuuYx3k/hqdefault.jpg",
       "episodes": [
         {
-          "id": "peppa_muddy_puddle",
-          "episodeTitle": "Muddy Puddle Jump",
-          "seasonNumber": 1,
-          "episodeNumber": 1,
-          "youtubeUrl": "https://www.youtube.com/watch?v=f4CBkJxHt5M",
-          "cefrLevel": "A1",
-          "enSubtitleUrl": "",
-          "arSubtitleUrl": ""
-        }
-      ]
-    },
-    {
-      "id": "pocoyo",
-      "seriesTitle": "Pocoyo",
-      "coverImageUrl": "",
-      "cefrLevel": "A1",
-      "englishAccent": "Other",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLF06QSQtcR4dsdCM138oBKaLvmKaXHHvK",
-      "officialChannelUrl": "https://www.youtube.com/@pocoyoenglish",
-      "episodes": [
-        {
-          "id": "pocoyo_pack_1",
-          "episodeTitle": "Pocoyo English - Full Episodes Pack 1",
-          "seasonNumber": 1,
-          "episodeNumber": 1,
-          "youtubeUrl": "https://www.youtube.com/watch?v=dDP-jzPV5fo",
-          "cefrLevel": "A1",
-          "enSubtitleUrl": "",
-          "arSubtitleUrl": ""
-        }
-      ]
-    },
-    {
-      "id": "bluey",
-      "seriesTitle": "Bluey",
-      "coverImageUrl": "",
-      "cefrLevel": "A2",
-      "englishAccent": "Australian",
-      "playlistUrl": "",
-      "officialChannelUrl": "https://www.youtube.com/@Bluey",
-      "episodes": [
-        {
-          "id": "bluey_imaginary_journeys",
-          "episodeTitle": "Imaginary Journeys",
-          "seasonNumber": 1,
-          "episodeNumber": 1,
-          "youtubeUrl": "https://www.youtube.com/watch?v=6wPyEsGqobM",
-          "cefrLevel": "A2",
-          "enSubtitleUrl": "",
-          "arSubtitleUrl": ""
-        }
-      ]
-    },
-    {
-      "id": "masha_bear",
-      "seriesTitle": "Masha and the Bear",
-      "coverImageUrl": "",
-      "cefrLevel": "A2",
-      "englishAccent": "Other",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PL-yqdhzdKqQRAm93SDGOtPK8KIe2QZQTO",
-      "officialChannelUrl": "https://www.youtube.com/c/MashaBearEN",
-      "episodes": []
-    },
-    {
-      "id": "spongebob",
-      "seriesTitle": "SpongeBob SquarePants",
-      "coverImageUrl": "",
-      "cefrLevel": "B1",
-      "englishAccent": "American",
-      "playlistUrl": "",
-      "officialChannelUrl": "https://www.youtube.com/@SpongeBobOfficial",
-      "episodes": []
-    }
-  ]
-}
+          "id": "en_wheels_on_the_bus",
+          "episodeTitle": "Wheels on the Bus (Play Version)",
+          "youtubeUrl": "https://www.youtube.com/watch?v=TJmTHuuYx3k",
+          "level": "A1",
+          "subtitleTimingStatus": "estimated_for_initial_ui_testing",
+          "subtitles": {
+            "original": {
+              "language": "en",
+              "cues": [
+                {
+                  "startSec": 5,
+                  "endSec": 10,
+                  "text": "The wheels on the bus go round and round."
+                },
+                {
+                  "startSec": 10,
+                  "endSec": 14,
+                  "text": "Round and round."
+                },
+                {
+                  "startSec": 14,
+                  "endSec": 18,
+                  "text": "Round and round."
+                },
+                {
+                  "startSec": 18,
